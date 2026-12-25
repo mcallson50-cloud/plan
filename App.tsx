@@ -322,7 +322,7 @@ const App: React.FC = () => {
                 </li>
                 <li className="flex items-center space-x-3">
                   <Phone size={16} className="text-indigo-400 flex-shrink-0" />
-                  <a href="tel:+15056449212" className="hover:text-white transition-colors">+1 (505) 644-9212</a>
+                  <a href="tel:+19453960950" className="hover:text-white transition-colors">+1 (945) 396 0950</a>
                 </li>
                 <li>
                   <Link to="/contact-information" className="text-indigo-400 hover:text-indigo-300 font-medium text-xs underline underline-offset-4">
